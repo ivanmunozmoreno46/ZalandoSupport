@@ -1,0 +1,6 @@
+{
+  "name": "Zalando NLP Classifier",
+  "description": "High-performance NLP classification microservice for customer support taxonomy and metadata extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
